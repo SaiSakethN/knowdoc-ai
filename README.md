@@ -16,6 +16,8 @@ Document search and question answering with inspectable citations. Upload a sour
 - Supports document sharing, access revocation, version comparison and reindexing.
 - Checks document access before retrieval and again before returning answers or resolving citations.
 
+Visitors can [try the citation walkthrough](https://knowdoc-ai.vercel.app/?demo=citations) without an account or upload. This illustrative, browser-only sample uses a fictional policy with two versions and shows an unsupported question; it is separate from live retrieval and evaluation. The source disclosure adapts the MIT-licensed [shadcn/ui Collapsible featured on 21st.dev](https://21st.dev/@shadcn/components/collapsible), using Radix primitives and KnowDoc styling.
+
 The public demo runs on Vercel and Neon Free. Create an account and upload your own documents; local accounts and uploads are separate from the hosted app.
 
 ## Hosted and local editions

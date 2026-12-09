@@ -1,0 +1,27 @@
+.citation-demo{width:min(100% - 2rem,66rem);margin:0 auto;padding:clamp(1rem,4vw,3rem) 0 3rem}
+.citation-demo-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem}
+.citation-demo-back,.citation-demo-pill,.citation-demo-card h2,.citation-demo-version{display:inline-flex;align-items:center;gap:.5rem}
+.citation-demo-back{font-weight:600;min-height:44px}
+.citation-demo-pill{background:var(--tint);color:#4135a6;border-radius:2rem;padding:.35rem .75rem;font-size:.8rem;font-weight:650}
+.citation-demo-pill.warning{background:#fff1d6;color:#764811}
+.citation-demo-hero{margin:clamp(1.8rem,6vw,4.1rem) 0 1.7rem}
+.citation-demo-hero h1{max-width:24ch;font-size:clamp(2.15rem,5vw,4.2rem);line-height:1.08;margin:.35rem 0 1rem;letter-spacing:-.045em}
+.citation-demo-hero p,.citation-demo-footnote{max-width:68ch;color:#525c73}
+.citation-demo-grid{display:grid;grid-template-columns: .9fr 1.1fr;gap:1rem;align-items:start}
+.citation-demo-card{min-width:0;padding:clamp(1rem,3vw,1.8rem);background:#fff;border:1px solid var(--line);border-radius:1rem}
+.citation-demo-card h2{font-size:1.08rem;margin:0 0 1.15rem}
+.citation-demo-card svg{flex-shrink:0;color:var(--accent)}
+.citation-demo-version{display:flex;flex-wrap:wrap;font-size:.88rem;font-weight:600;margin:0 0 1.15rem;gap:.55rem}
+.citation-demo-version select{margin:0;min-height:44px;padding:.35rem .55rem;width:100%;background:#fafaff}
+.citation-demo-label{font-size:.86rem;font-weight:650;margin:0 0 .55rem}
+.citation-demo-questions{display:grid;gap:.55rem}
+.citation-demo-questions button,.citation-demo-source{font-size:.92rem;text-align:left;min-height:44px;padding:.55rem .75rem;border:1px solid var(--line);border-radius:.6rem;background:#fff;color:var(--ink)}
+.citation-demo-questions button:hover,.citation-demo-source:hover{border-color:#a39bea}
+.citation-demo-questions button[aria-pressed=true]{background:var(--tint);color:#4135a6;border-color:#b7aef7;font-weight:650}
+.citation-demo-answer{font-size:clamp(1.17rem,2.8vw,1.55rem);font-weight:600;margin:.9rem 0 1rem}
+.citation-demo-evidence{border-left:3px solid #7669e6;background:#f6f5ff;margin:1rem 0 0;padding:.7rem .9rem;border-radius:.25rem}
+.citation-demo-evidence p{margin:0;color:#525c73;font-size:.84rem}
+.citation-demo-evidence blockquote{margin:.35rem 0 0;line-height:1.65}
+.citation-demo-footnote{margin-top:1.25rem;font-size:.88rem}
+.auth-form .citation-demo-entry{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:48rem){.citation-demo-grid{grid-template-columns:1fr}}
